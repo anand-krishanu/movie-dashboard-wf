@@ -1,0 +1,66 @@
+/* Base Styles */
+body {
+  background-color: #f7f7f7;
+  color: #212529;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.card img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* --- Dark Mode Styles --- */
+
+.form-check {
+    margin-left: 30px;
+    margin-top: 7px;
+}
+
+.form-check-label {
+    white-space: nowrap;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark-mode .navbar {
+  background-color: #222 !important;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .btn-outline-primary {
+  color: #f1f1f1;
+  border-color: #f1f1f1;
+}
+
+body.dark-mode .btn-outline-primary:hover {
+  background-color: #f1f1f1;
+  color: #121212;
+}
+
+body.dark-mode h4 {
+  color: #f1f1f1;
+}
+
+.btn-outline-danger {
+  border-radius: 10px;
+}
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
