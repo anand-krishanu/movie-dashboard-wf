@@ -1,8 +1,10 @@
-/* Base Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 body {
   background-color: #f7f7f7;
   color: #212529;
   transition: background-color 0.4s ease, color 0.4s ease;
+  font-family: 'Poppins', sans-serif;
 }
 
 .card img {
@@ -16,15 +18,53 @@ body {
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
-/* --- Dark Mode Styles --- */
+/* --- Navbar--- */
+.navbar {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  font-size: 1.25rem;
+}
 
-.form-check {
-    margin-left: 30px;
-    margin-top: 7px;
+.navbar-brand {
+  font-size: 2rem;
+  padding-left: 10px;
+}
+
+.navbar .form-control {
+  font-size: 1.1rem;
+  height: 48px;
+  padding: 10px 16px;
+}
+
+.navbar .btn {
+  font-size: 1.1rem;
+  height: 48px;
+  padding: 10px 24px;
 }
 
 .form-check-label {
-    white-space: nowrap;
+  font-size: 1.1rem;
+  padding-left: 8px;
+}
+
+.form-check-input {
+  width: 2.2em;
+  height: 1.2em;
+}
+
+body.dark-mode .navbar {
+  font-size: 1.25rem;
+}
+
+/* --- Dark Mode--- */
+
+.form-check {
+  margin-left: 30px;
+  margin-top: 7px;
+}
+
+.form-check-label {
+  white-space: nowrap;
 }
 
 body.dark-mode {
@@ -64,20 +104,42 @@ body.dark-mode h4 {
   color: white;
 }
 
-/* --- Movie Carousel --- */
-#movieCarousel img {
-  height: 450px;
+/* ------------------------------------------------------------------------------------------------------------------------ */
+.carousel {
+  margin-bottom: 30px !important;
+}
+
+.carousel-item img {
+  height: 400px;
   object-fit: cover;
-  border-radius: 15px;
-}
-
-#movieCarousel .carousel-caption {
-  background: rgba(0, 0, 0, 0.6);
   border-radius: 10px;
-  padding: 10px 15px;
+  mask-image: linear-gradient(to left, transparent, #212121);
 }
 
-/* Dark mode tweak for caption */
-body.dark-mode #movieCarousel .carousel-caption {
-  background: rgba(255, 255, 255, 0.1);
+.carousel-item h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.carousel-item p {
+  margin-bottom: 5px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  background-size: 100% 100%;
+}
+
+.carousel-control-prev-icon::after,
+.carousel-control-next-icon::after {
+  content: '';
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.8);
 }

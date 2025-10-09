@@ -1,4 +1,4 @@
-// --- Sample Movie Data ---
+// Sample Movie Data 
 const movies = [
   { title: "Inception", genre: "Action", poster: "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg" },
   { title: "The Dark Knight", genre: "Action", poster: "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg" },
@@ -16,7 +16,7 @@ const searchInput = document.getElementById("searchInput");
 // Load watch later list from local storage
 let watchLater = JSON.parse(localStorage.getItem("watchLater")) || [];
 
-// --- Render Movie Cards ---
+// Render Movie Cards 
 function renderMovies(movieArray) {
   movieGrid.innerHTML = "";
   movieArray.forEach((movie) => {
@@ -38,7 +38,7 @@ function renderMovies(movieArray) {
   });
 }
 
-// --- Filter by Genre ---
+// Filter by Genre 
 document.querySelectorAll(".genre-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
     const genre = btn.dataset.genre;
@@ -51,7 +51,7 @@ document.querySelectorAll(".genre-btn").forEach((btn) => {
   });
 });
 
-// --- Add to Watch Later ---
+// Add to Watch Later 
 function addToWatchLater(title) {
   const movie = movies.find((m) => m.title === title);
   if (!watchLater.some((m) => m.title === title)) {
@@ -63,17 +63,15 @@ function addToWatchLater(title) {
   }
 }
 
-// --- Remove from Watch Later ---
+// Remove from Watch Later 
 function removeFromWatchLater(title) {
-  // Filter out the movie to remove
   watchLater = watchLater.filter((movie) => movie.title !== title);
 
-  // Update local storage and re-render
   localStorage.setItem("watchLater", JSON.stringify(watchLater));
   renderWatchLater();
 }
 
-// --- Render Watch Later ---
+// Render Watch Later 
 function renderWatchLater() {
   watchLaterList.innerHTML = "";
 
@@ -93,7 +91,7 @@ function renderWatchLater() {
         <div class="card-body text-center">
           <p class="small mb-1">${movie.title}</p>
           <button class="btn btn-sm btn-outline-danger" onclick="removeFromWatchLater('${movie.title}')">
-            ❌ Remove
+             Remove
           </button>
         </div>
       </div>
@@ -103,7 +101,7 @@ function renderWatchLater() {
 }
 
 
-// --- Simulated Delayed Search (using Promise + setTimeout) ---
+// Search
 function searchMovies(query) {
   return new Promise((resolve) => {
     setTimeout(() => {
@@ -111,11 +109,11 @@ function searchMovies(query) {
         movie.title.toLowerCase().includes(query.toLowerCase())
       );
       resolve(results);
-    }, 1000); // delay 1s to simulate API
+    }, 1000);
   });
 }
 
-// --- Handle Search ---
+// Handle Search 
 document.getElementById("searchBtn").addEventListener("click", async () => {
   const query = searchInput.value.trim();
   if (query === "") {
@@ -131,7 +129,7 @@ document.getElementById("searchBtn").addEventListener("click", async () => {
   }
 });
 
-// --- Dark/Light Mode Toggle ---
+// Dark/Light Mode Toggle 
 const themeToggle = document.getElementById("themeToggle");
 
 // Load saved theme from localStorage
@@ -151,6 +149,6 @@ themeToggle.addEventListener("change", () => {
   }
 });
 
-// --- Initial Load ---
+// Initial
 renderMovies(movies);
 renderWatchLater();
