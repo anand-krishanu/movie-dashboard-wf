@@ -64,3 +64,20 @@ body.dark-mode h4 {
   color: white;
 }
 
+/* --- Movie Carousel --- */
+#movieCarousel img {
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+#movieCarousel .carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  padding: 10px 15px;
+}
+
+/* Dark mode tweak for caption */
+body.dark-mode #movieCarousel .carousel-caption {
+  background: rgba(255, 255, 255, 0.1);
+}
