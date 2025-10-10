@@ -1,12 +1,5 @@
 // Sample Movie Data 
-const movies = [
-  { title: "Inception", genre: "Action", poster: "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg" },
-  { title: "The Dark Knight", genre: "Action", poster: "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg" },
-  { title: "Interstellar", genre: "Drama", poster: "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg" },
-  { title: "Joker", genre: "Drama", poster: "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg" },
-  { title: "The Hangover", genre: "Comedy", poster: "https://upload.wikimedia.org/wikipedia/en/9/9f/The_Hangover_Trilogy_DVD_cover.jpg" },
-  { title: "Deadpool", genre: "Comedy", poster: "https://upload.wikimedia.org/wikipedia/en/2/23/Deadpool_%282016_poster%29.png" },
-];
+let movies = [];
 
 // DOM elements
 const movieGrid = document.getElementById("movieGrid");
@@ -15,6 +8,16 @@ const searchInput = document.getElementById("searchInput");
 
 // Load watch later list from local storage
 let watchLater = JSON.parse(localStorage.getItem("watchLater")) || [];
+
+fetch("js/movies.json")
+  .then(response => response.json())
+  .then(data => {
+    movies = data;
+    renderMovies(movies);
+    renderWatchLater();
+  })
+  .catch(err => console.error("Error loading movies:", err));
+
 
 // Render Movie Cards 
 function renderMovies(movieArray) {
@@ -77,7 +80,7 @@ function renderWatchLater() {
 
   if (watchLater.length === 0) {
     watchLaterList.innerHTML =
-      "<p class='text-muted text-center'>No movies added yet.</p>";
+      "<p style='color: white;' class='text-center'>No movies added yet.</p>";
     return;
   }
 

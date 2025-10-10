@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Inception",
+    "genre": "Action",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg"
+  },
+  {
+    "title": "Interstellar",
+    "genre": "Drama",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+  },
+  {
+    "title": "Joker",
+    "genre": "Drama",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg"
+  },
+  {
+    "title": "The Hangover",
+    "genre": "Comedy",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9f/The_Hangover_Trilogy_DVD_cover.jpg"
+  },
+  {
+    "title": "Deadpool",
+    "genre": "Comedy",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/23/Deadpool_%282016_poster%29.png"
+  },
+  {
+    "title": "Pirates of the Caribbean",
+    "genre": "Action",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE5MjkwODI3Nl5BMl5BanBnXkFtZTcwNjcwMDk4NA@@._V1_.jpg"
+  },
+  {
+    "title": "Baby Driver",
+    "genre": "Action",
+    "poster": "https://m.media-amazon.com/images/I/712liMa2qdL._UF1000,1000_QL80_.jpg"
+  }
+]
